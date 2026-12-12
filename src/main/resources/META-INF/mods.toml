@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="rf_doomed_bridge"
+version="1.0.0"
+displayName="Refurbished Generator FE Bridge"
+authors="you"
+description='''Adds a Forge Energy (FE) output to the Electricity Generator from MrCrayfish's Furniture Refurbished, so it can power Doomed machines and conduits.'''
+
+[[dependencies.rf_doomed_bridge]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.rf_doomed_bridge]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.rf_doomed_bridge]]
+    modId="refurbished_furniture"
+    mandatory=true
+    versionRange="[1.0.20,)"
+    ordering="AFTER"
+    side="BOTH"

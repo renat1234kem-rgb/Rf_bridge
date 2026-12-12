@@ -1,0 +1,16 @@
+{
+  "block.rf_doomed_bridge.fe_adapter": "FE Adapter",
+  "item.rf_doomed_bridge.fe_wire": "FE Wire",
+  "tooltip.rf_doomed_bridge.fe_wire.1": "Click an FE Adapter, then click a machine to link it.",
+  "tooltip.rf_doomed_bridge.fe_wire.2": "Click a linked machine again to unlink. Shift + click the adapter clears all links.",
+  "message.rf_doomed_bridge.selected": "Adapter selected. Now click a machine.",
+  "message.rf_doomed_bridge.cleared": "All FE links of the adapter removed.",
+  "message.rf_doomed_bridge.select_first": "Click an FE Adapter first.",
+  "message.rf_doomed_bridge.other_dimension": "The adapter is in another dimension.",
+  "message.rf_doomed_bridge.source_missing": "Adapter not found. Select it again.",
+  "message.rf_doomed_bridge.not_energy": "This block does not accept energy (FE).",
+  "message.rf_doomed_bridge.added": "Link added.",
+  "message.rf_doomed_bridge.removed": "Link removed.",
+  "message.rf_doomed_bridge.full": "Too many links (max %s).",
+  "message.rf_doomed_bridge.too_far": "Too far (max %s blocks)."
+}

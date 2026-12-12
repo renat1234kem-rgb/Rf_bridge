@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:copper_ingot" },
+    { "item": "minecraft:string" },
+    { "item": "minecraft:redstone" }
+  ],
+  "result": { "item": "rf_doomed_bridge:fe_wire" }
+}

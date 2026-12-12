@@ -1,0 +1,16 @@
+{
+  "block.rf_doomed_bridge.fe_adapter": "FE-адаптер",
+  "item.rf_doomed_bridge.fe_wire": "FE-провод",
+  "tooltip.rf_doomed_bridge.fe_wire.1": "Кликни по FE-адаптеру, затем по машине, чтобы привязать её.",
+  "tooltip.rf_doomed_bridge.fe_wire.2": "Повторный клик по машине снимает связь. Shift + клик по адаптеру убирает все связи.",
+  "message.rf_doomed_bridge.selected": "Адаптер выбран. Теперь кликни по машине.",
+  "message.rf_doomed_bridge.cleared": "Все FE-связи адаптера удалены.",
+  "message.rf_doomed_bridge.select_first": "Сначала кликни по FE-адаптеру.",
+  "message.rf_doomed_bridge.other_dimension": "Адаптер находится в другом измерении.",
+  "message.rf_doomed_bridge.source_missing": "Адаптер не найден. Выбери его заново.",
+  "message.rf_doomed_bridge.not_energy": "Этот блок не принимает энергию (FE).",
+  "message.rf_doomed_bridge.added": "Связь добавлена.",
+  "message.rf_doomed_bridge.removed": "Связь удалена.",
+  "message.rf_doomed_bridge.full": "Слишком много связей (максимум %s).",
+  "message.rf_doomed_bridge.too_far": "Слишком далеко (максимум %s блоков)."
+}
